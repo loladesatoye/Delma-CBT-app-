@@ -1,0 +1,6 @@
+{
+  "name": "My School CBT Portal",
+  "description": "Computer-Based Examination System for school subject assessments, timed testing, and instant result review.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
